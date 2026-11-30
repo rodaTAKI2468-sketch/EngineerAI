@@ -17,7 +17,7 @@ export default function StudentPage() {
         <h1>Learn the method.<br /><em>Understand the engineering.</em></h1>
         <p>A learning-focused workspace for students who want to explore engineering calculations, visualise results and understand the steps behind them.</p>
         <div className="portal-actions">
-          <Link className="portal-button portal-button-primary" href="/dashboard/student/">Open student dashboard <span>→</span></Link>
+          <Link className="portal-button portal-button-primary" href="/register/">Create student account <span>→</span></Link>
           <a className="portal-button portal-button-outline" href="https://engineerai-roda.streamlit.app" target="_blank" rel="noreferrer">Launch current prototype ↗</a>
         </div>
       </section>

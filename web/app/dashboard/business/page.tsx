@@ -1,12 +1,14 @@
 import Link from "next/link";
+import ProtectedWorkspace from "../../../components/protected-workspace";
 
 export const metadata = {
-  title: "Business dashboard preview | EngineerAI Technologies",
+  title: "Business dashboard | EngineerAI Technologies",
   description: "Preview of the EngineerAI business workspace.",
 };
 
 export default function BusinessDashboardPage() {
   return (
+    <ProtectedWorkspace requiredRole="business">
     <main className="portal-shell dashboard-shell">
       <header className="portal-header">
         <Link className="portal-brand" href="/"> <span className="portal-brand-mark">E</span> Engineer<span>AI</span> </Link>
@@ -15,8 +17,8 @@ export default function BusinessDashboardPage() {
       <section className="dashboard-welcome">
         <div className="portal-eyebrow">BUSINESS WORKSPACE / PREVIEW</div>
         <h1>Your engineering<br /><em>work environment.</em></h1>
-        <p>This is a preview of the business dashboard. Secure company accounts, team permissions and private project records will be enabled as the business platform is developed.</p>
-        <div className="preview-banner"><strong>Preview mode</strong><span>This page is public and is not protected by user accounts yet.</span></div>
+        <p>Your business workspace. Business verification and team permissions will be added before private company projects are enabled.</p>
+        <div className="preview-banner"><strong>Preview mode</strong><span>You are signed in. Your workspace access is checked against your account profile.</span></div>
       </section>
       <section className="dashboard-cards">
         <article className="dashboard-card">
@@ -41,5 +43,7 @@ export default function BusinessDashboardPage() {
       <div className="dashboard-bottom"><Link href="/business/">← Business access details</Link><Link href="/account/">Account portal →</Link></div>
       <footer className="portal-footer"><span>© 2026 EngineerAI Technologies (Pty) Ltd.</span><Link href="/">Back to homepage</Link></footer>
     </main>
+    </ProtectedWorkspace>
   );
 }
+

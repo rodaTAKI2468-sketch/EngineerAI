@@ -15,7 +15,8 @@ export default function AccountPage() {
       <section className="portal-hero">
         <div className="portal-eyebrow">ENGINEERAI ACCOUNT PORTAL</div>
         <h1>One account.<br /><em>Two workspaces.</em></h1>
-        <p>Choose the workspace that matches how you use EngineerAI. The planned account system will use one secure sign-in, with access and tools based on your account type.</p>
+        <p>Use one EngineerAI account to sign in to the workspace that matches how you use the platform.</p>
+        <div className="portal-actions"><Link className="portal-button portal-button-primary" href="/register/">Create account <span>→</span></Link><Link className="portal-button portal-button-outline" href="/login/">Sign in</Link></div>
       </section>
       <section className="workspace-grid" aria-label="Choose your workspace">
         <article className="workspace-card">
@@ -28,7 +29,7 @@ export default function AccountPage() {
             <li>Student verification before paid access</li>
             <li>Personal learning workspace</li>
           </ul>
-          <Link className="portal-button portal-button-primary" href="/dashboard/student/">Preview student dashboard <span>→</span></Link>
+          <Link className="portal-button portal-button-primary" href="/register/">Create student account <span>→</span></Link>
           <Link className="portal-text-link" href="/student/">Explore student access</Link>
         </article>
         <article className="workspace-card workspace-business">
@@ -41,14 +42,14 @@ export default function AccountPage() {
             <li>Business and team access options</li>
             <li>Project tools as they become available</li>
           </ul>
-          <Link className="portal-button portal-button-dark" href="/dashboard/business/">Preview business dashboard <span>→</span></Link>
+          <Link className="portal-button portal-button-dark" href="/register/">Create business account <span>→</span></Link>
           <Link className="portal-text-link" href="/business/">Explore business access</Link>
         </article>
       </section>
       <section className="account-status">
-        <div className="status-indicator"><span /> ACCOUNT SYSTEM IN DEVELOPMENT</div>
-        <h2>Secure sign-in is the next connection.</h2>
-        <p>This portal currently lets you explore the two workspace previews. Registration, password sign-in, student verification and account permissions are not active yet. No passwords or payment details are requested or stored on this page.</p>
+        <div className="status-indicator"><span /> SHARED ACCOUNT SYSTEM</div>
+        <h2>One login, separate workspaces.</h2>
+        <p>Create an account and choose Student or Business during registration. Your workspace role is stored in your EngineerAI profile. Student verification, business verification and subscriptions are separate steps and are not active yet.</p>
       </section>
       <footer className="portal-footer"><span>© 2026 EngineerAI Technologies (Pty) Ltd.</span><Link href="/">EngineerAI public website</Link></footer>
     </main>

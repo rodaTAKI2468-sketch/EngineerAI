@@ -1,12 +1,14 @@
 import Link from "next/link";
+import ProtectedWorkspace from "../../../components/protected-workspace";
 
 export const metadata = {
-  title: "Student dashboard preview | EngineerAI Technologies",
+  title: "Student dashboard | EngineerAI Technologies",
   description: "Preview of the EngineerAI student workspace.",
 };
 
 export default function StudentDashboardPage() {
   return (
+    <ProtectedWorkspace requiredRole="student">
     <main className="portal-shell dashboard-shell">
       <header className="portal-header">
         <Link className="portal-brand" href="/"> <span className="portal-brand-mark">E</span> Engineer<span>AI</span> </Link>
@@ -15,8 +17,8 @@ export default function StudentDashboardPage() {
       <section className="dashboard-welcome">
         <div className="portal-eyebrow">STUDENT WORKSPACE / PREVIEW</div>
         <h1>Your engineering<br /><em>learning space.</em></h1>
-        <p>This is a preview of the student dashboard. Sign-in, student verification and saved personal progress will be enabled when the shared account system is connected.</p>
-        <div className="preview-banner"><strong>Preview mode</strong><span>This page is public and is not protected by user accounts yet.</span></div>
+        <p>Your student workspace. Student verification will be required before student subscription benefits are activated.</p>
+        <div className="preview-banner"><strong>Preview mode</strong><span>You are signed in. Your workspace access is checked against your account profile.</span></div>
       </section>
       <section className="dashboard-cards">
         <article className="dashboard-card dashboard-card-featured">
@@ -41,5 +43,7 @@ export default function StudentDashboardPage() {
       <div className="dashboard-bottom"><Link href="/student/">← Student access details</Link><Link href="/account/">Account portal →</Link></div>
       <footer className="portal-footer"><span>© 2026 EngineerAI Technologies (Pty) Ltd.</span><Link href="/">Back to homepage</Link></footer>
     </main>
+    </ProtectedWorkspace>
   );
 }
+
