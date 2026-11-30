@@ -30,12 +30,12 @@ export default function Home() {
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#capabilities">Capabilities</a>
-          <a href="#students">Students</a>
-          <a href="#business">Business</a>
+          <a href="/student/">Students</a>
+          <a href="/business/">Business</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a className="header-link" href="#pricing">View plans <span>↗</span></a>
+        <a className="header-link" href="/account/">Sign in / Register <span>↗</span></a>
       </header>
 
       <section className="hero" id="home">
@@ -104,7 +104,7 @@ export default function Home() {
             <h2>Build understanding.<br/><em>Strengthen confidence.</em></h2>
             <p>Engineering education is about more than reaching a numerical answer. EngineerAI is being designed to help students follow the method, interpret diagrams and understand why each step matters.</p>
             <ul>{studentBenefits.map((item) => <li key={item}><span>✓</span>{item}</li>)}</ul>
-            <a className="text-link" href="#pricing">Explore student access <span>→</span></a>
+            <a className="text-link" href="/student/">Explore student access <span>→</span></a>
           </div>
           <div className="learning-card">
             <div className="learning-top"><span>LEARNING WORKFLOW / 01</span><span>EXAMPLE</span></div>
@@ -125,7 +125,7 @@ export default function Home() {
             <h2>Tools for more<br/><em>consistent workflows.</em></h2>
             <p>We aim to help engineering teams organise calculations and work through technical problems with clear, repeatable digital processes.</p>
             <ul>{businessBenefits.map((item) => <li key={item}><span>✓</span>{item}</li>)}</ul>
-            <a className="button button-light" href="#contact">Discuss business access <span>→</span></a>
+            <a className="button button-light" href="/business/">Explore business access <span>→</span></a>
           </div>
           <div className="business-graphic">
             <div className="graphic-head"><span>ENGINEERING WORKSPACE</span><span>CONCEPT</span></div>
@@ -165,7 +165,7 @@ export default function Home() {
             <p>Proposed introductory price. Student verification is intended before access is granted.</p>
             <div className="price-rule"></div>
             <ul>{studentBenefits.map((item) => <li key={item}><span>✓</span>{item}</li>)}</ul>
-            <div className="price-foot">Annual option under consideration: R400 / year.</div>
+            <div className="price-foot">Annual option under consideration: R400 / year.</div><a className="text-link" href="/account/">Choose student access →</a>
           </article>
           <article className="price-card business-price">
             <div className="price-kicker">BUSINESS ACCESS</div><h3>For teams with professional requirements.</h3>
@@ -173,7 +173,7 @@ export default function Home() {
             <p>Business pricing will be based on team size, tools and workflow requirements.</p>
             <div className="price-rule"></div>
             <ul>{businessBenefits.map((item) => <li key={item}><span>✓</span>{item}</li>)}</ul>
-            <div className="price-foot">Business plans are being developed.</div>
+            <div className="price-foot">Business plans are being developed.</div><a className="text-link" href="/account/">Choose business access →</a>
           </article>
         </div>
         <p className="pricing-note">Indicative pricing only. Online registration, subscriptions and payments are not yet available. No payment should be made through this preview website.</p>
@@ -193,7 +193,7 @@ export default function Home() {
         <div className="footer-main">
           <a className="brand footer-brand" href="#home"><span className="brand-mark">E</span><span className="brand-name">Engineer<span>AI</span><small>TECHNOLOGIES</small></span></a>
           <p>Engineering insight. Built for better work.</p>
-          <nav className="footer-nav" aria-label="Footer navigation"><a href="#capabilities">Capabilities</a><a href="#students">Students</a><a href="#business">Business</a><a href="#about">About</a><a href="#pricing">Pricing</a></nav>
+          <nav className="footer-nav" aria-label="Footer navigation"><a href="#capabilities">Capabilities</a><a href="/student/">Students</a><a href="/business/">Business</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="/account/">Account</a></nav>
         </div>
         <div className="footer-bottom"><span>© 2026 EngineerAI Technologies (Pty) Ltd. All rights reserved.</span><span>South Africa</span></div>
       </footer>
