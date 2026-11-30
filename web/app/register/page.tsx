@@ -2,15 +2,12 @@
 
 import Link from "next/link";
 import { FormEvent, useState } from "react";
-import { useSearchParams } from "next/navigation";
 import { getSupabaseBrowserClient } from "../../lib/supabase/client";
 
 type AccountType = "student" | "business";
 
 export default function RegisterPage() {
-  const params = useSearchParams();
-  const initialRole = params.get("role") === "business" ? "business" : "student";
-  const [accountType, setAccountType] = useState<AccountType>(initialRole);
+  const [accountType, setAccountType] = useState<AccountType>("student");
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
