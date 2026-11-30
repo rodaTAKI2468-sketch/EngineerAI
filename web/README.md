@@ -1,6 +1,6 @@
-# EngineerAI Commercial Website (Preview)
+# EngineerAI Technologies website
 
-This folder contains the first public-facing website foundation for EngineerAI, built with Next.js and React.
+The public-facing website for EngineerAI Technologies (Pty) Ltd. Built with Next.js 15 and React 19.
 
 ## Run locally
 
@@ -14,25 +14,26 @@ npm run dev
 
 Open http://localhost:3000.
 
-## Current scope
+## Current website scope
 
-- Responsive marketing website.
-- Student and business product positioning.
-- Engineering tool overview.
-- Proposed student pricing (R40/month and R400/year).
-- Business plan positioning.
-- Link to the existing Streamlit engineering prototype.
+- Corporate company introduction and positioning.
+- Engineering platform and capability overview.
+- Separate student and business information.
+- Indicative South African student pricing.
+- Current Streamlit engineering prototype link.
+- Responsive layouts and search metadata.
 
-## Not implemented yet
+## Not live yet
 
-This is a website preview, not a production subscription application. It does not yet include:
-- User registration or login.
-- Student document verification.
-- Database or saved projects.
-- Payment processing or subscription activation.
-- Business team accounts.
-- Engineering API integration.
+This website is currently an informational preview. It does not yet provide:
+- Customer registration or login.
+- Student verification.
+- Database-backed accounts or saved projects.
+- Paystack checkout, recurring billing or payment verification.
+- Subscription entitlements or business team administration.
+- Production engineering API integration.
+- A live contact form or published company contact address.
 
-Those features must be implemented and security-tested before collecting payments or promising paid access.
+Do not collect payments or promise paid access until those services have been implemented, tested and secured.
 
-The existing Streamlit application remains separate and unchanged.
+The existing Streamlit engineering prototype remains separate and unchanged.
