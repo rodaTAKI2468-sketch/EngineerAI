@@ -18,7 +18,8 @@ Open http://localhost:3000.
 
 - Corporate company introduction and positioning.
 - Engineering platform and capability overview.
-- Separate student and business information.
+- Dedicated student and business landing pages.
+- Shared account portal with separate student and business dashboard previews.
 - Indicative South African student pricing.
 - Current Streamlit engineering prototype link.
 - Responsive layouts and search metadata.
@@ -26,7 +27,7 @@ Open http://localhost:3000.
 ## Not live yet
 
 This website is currently an informational preview. It does not yet provide:
-- Customer registration or login.
+- Secure customer registration or login (portal pages are previews only).
 - Student verification.
 - Database-backed accounts or saved projects.
 - Paystack checkout, recurring billing or payment verification.
@@ -37,6 +38,16 @@ This website is currently an informational preview. It does not yet provide:
 Do not collect payments or promise paid access until those services have been implemented, tested and secured.
 
 The existing Streamlit engineering prototype remains separate and unchanged.
+
+## Student and business portal routes
+
+- `/student/` — student overview and current prototype link.
+- `/business/` — business overview.
+- `/account/` — shared account portal and workspace selection.
+- `/dashboard/student/` — student dashboard preview.
+- `/dashboard/business/` — business dashboard preview.
+
+These pages currently provide navigation and previews only. Dashboard previews are public and are not access-controlled. Connect a secure authentication provider and database before accepting credentials, saving user data, verifying students, or exposing private business information.
 
 
 ## Deploy on Cloudflare Pages (free static hosting)
