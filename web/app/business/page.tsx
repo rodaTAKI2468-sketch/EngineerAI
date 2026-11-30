@@ -17,7 +17,7 @@ export default function BusinessPage() {
         <h1>Engineering workflows.<br /><em>Built for professional work.</em></h1>
         <p>A developing workspace for engineering businesses and teams looking for more structured calculation workflows and practical digital tools.</p>
         <div className="portal-actions">
-          <Link className="portal-button portal-button-dark" href="/dashboard/business/">Open business dashboard <span>→</span></Link>
+          <Link className="portal-button portal-button-dark" href="/register/">Create business account <span>→</span></Link>
           <Link className="portal-button portal-button-outline" href="/account/">Shared account portal</Link>
         </div>
       </section>
