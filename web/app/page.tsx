@@ -1,246 +1,201 @@
-const tools = [
-  {
-    number: "01",
-    title: "Beam analysis",
-    description:
-      "Set supports, add point loads, distributed loads and applied moments. Explore the response of your beam.",
-    tag: "Available in the current prototype",
-  },
-  {
-    number: "02",
-    title: "Shear force & bending moment",
-    description:
-      "Visualise SFD and BMD results and follow the equilibrium steps behind the answer.",
-    tag: "Available in the current prototype",
-  },
-  {
-    number: "03",
-    title: "Stress & section properties",
-    description:
-      "Work with rectangular or supplied section properties to calculate bending and shear stress.",
-    tag: "Available in the current prototype",
-  },
-  {
-    number: "04",
-    title: "More engineering tools",
-    description:
-      "Machine design, shafts, thermodynamics, fluid mechanics and manufacturing are on the roadmap.",
-    tag: "In development",
-  },
+const capabilities = [
+  { number: "01", title: "Structural analysis", text: "Explore beam behaviour, support reactions and loading conditions through a clear calculation workflow.", status: "Prototype available", symbol: "⌁" },
+  { number: "02", title: "Shear force & bending moment", text: "Visualise internal actions and connect diagrams to the equilibrium equations behind them.", status: "Prototype available", symbol: "∿" },
+  { number: "03", title: "Stress & section properties", text: "Work with section dimensions and material properties to investigate engineering stresses.", status: "Prototype available", symbol: "σ" },
+  { number: "04", title: "Further engineering disciplines", text: "Additional tools for machine design, thermodynamics, fluid mechanics and manufacturing are planned.", status: "Roadmap", symbol: "＋" },
 ];
 
-const studentFeatures = [
-  "Step-by-step worked solutions",
-  "Visual beam and loading diagrams",
+const studentBenefits = [
+  "Step-by-step calculation explanations",
+  "Visual loading and structural diagrams",
   "Support and loading configurations",
-  "Exam-style calculation workflow",
-  "Learning-focused explanations",
+  "A learning-focused engineering workflow",
 ];
 
-const businessFeatures = [
-  "Professional engineering workspaces",
-  "Saved projects and calculation history",
-  "Exportable calculation reports",
-  "Team access and administration",
-  "Business-focused engineering modules",
+const businessBenefits = [
+  "Structured engineering calculation workflows",
+  "Project records and calculation history (planned)",
+  "Technical report exports (planned)",
+  "Tools designed to grow with engineering teams",
 ];
 
 export default function Home() {
   return (
     <main>
-      <div className="announcement">
-        <span className="announcement-dot" />
-        Building the next generation of accessible engineering software
-      </div>
-
+      <div className="topline"><span className="status-dot" /> SOUTH AFRICAN ENGINEERING TECHNOLOGY</div>
       <header className="site-header">
-        <a className="brand" href="#" aria-label="EngineerAI home">
+        <a className="brand" href="#home" aria-label="EngineerAI home">
           <span className="brand-mark">E</span>
-          <span>Engineer<span className="brand-light">AI</span></span>
+          <span className="brand-name">Engineer<span>AI</span><small>TECHNOLOGIES</small></span>
         </a>
-        <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="#tools">Platform</a>
+        <nav className="main-nav" aria-label="Main navigation">
+          <a href="#capabilities">Capabilities</a>
           <a href="#students">Students</a>
-          <a href="#business">Businesses</a>
-          <a href="#pricing">Pricing</a>
+          <a href="#business">Business</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
         </nav>
-        <a className="header-cta" href="#pricing">Explore plans <span>↗</span></a>
+        <a className="header-link" href="#pricing">View plans <span>↗</span></a>
       </header>
 
-      <section className="hero shell">
+      <section className="hero" id="home">
         <div className="hero-copy">
-          <div className="eyebrow"><span /> ENGINEERING, EXPLAINED.</div>
-          <h1>Think like an engineer.<br /><em>Work with clarity.</em></h1>
-          <p className="hero-lede">
-            Engineering tools that do more than calculate. Understand the method,
-            see the results and build confidence in every step.
-          </p>
+          <div className="eyebrow"><span /> ENGINEERING. MADE CLEARER.</div>
+          <h1>Engineering insight for <em>better work.</em></h1>
+          <p className="hero-lede">We are building practical digital engineering tools that make calculations easier to explore, understand and apply — for students and professionals.</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#tools">Explore the platform <span>→</span></a>
-            <a className="button button-quiet" href="#pricing">View plans</a>
+            <a className="button button-primary" href="#capabilities">Explore our capabilities <span>→</span></a>
+            <a className="button button-outline" href="#about">About the company</a>
           </div>
-          <div className="hero-proof">
-            <span className="proof-icon">✓</span>
-            Built around real engineering methods
-            <span className="proof-separator">·</span>
-            Designed for students and professionals
-          </div>
+          <div className="hero-note"><span>01</span> South Africa first <i /> <span>02</span> Built for wider access</div>
         </div>
-
-        <div className="hero-visual" aria-label="Illustration of an engineering analysis workspace">
-          <div className="visual-glow" />
-          <div className="analysis-window">
-            <div className="window-top">
-              <div className="window-dots"><i /><i /><i /></div>
-              <span>ENGINEERAI / BEAM ANALYSIS</span>
-              <span className="window-status"><b /> MODEL READY</span>
-            </div>
-            <div className="window-body">
-              <div className="model-heading">
-                <div><small>ANALYSIS WORKSPACE</small><strong>Simply supported beam</strong></div>
-                <span className="model-chip">STATIC</span>
-              </div>
-              <div className="beam-canvas">
-                <div className="beam-line" />
-                <div className="support support-a"><span /></div>
-                <div className="support support-b"><span /></div>
-                <div className="load-arrow"><i /><b>5 kN</b></div>
-                <div className="dimension-line"><span>2.0 m</span><span>2.0 m</span></div>
-              </div>
-              <div className="result-grid">
-                <div className="result-card"><small>REACTION A</small><strong>5.00 <i>kN</i></strong><span className="result-positive">↑ Vertical</span></div>
-                <div className="result-card"><small>REACTION B</small><strong>5.00 <i>kN</i></strong><span className="result-positive">↑ Vertical</span></div>
-                <div className="result-card result-highlight"><small>MAX. BENDING MOMENT</small><strong>5.00 <i>kN·m</i></strong><span>At mid-span</span></div>
-              </div>
-              <div className="diagram-preview">
-                <div className="diagram-label"><span>SHEAR FORCE DIAGRAM</span><small>kN</small></div>
-                <div className="diagram-chart"><div className="chart-zero" /><div className="chart-shape" /></div>
-              </div>
-              <div className="window-footer"><span><b /> EQUILIBRIUM CHECK PASSED</span><span>Worked solution available ↗</span></div>
-            </div>
+        <div className="engineering-visual" aria-label="Illustrative beam analysis showing a simply supported beam under a central point load">
+          <div className="visual-heading"><span>ENGINEERAI / STRUCTURAL ANALYSIS</span><span className="visual-status"><i /> EXAMPLE MODEL</span></div>
+          <div className="model-title"><div><small>LOAD CASE 01</small><strong>Simply supported beam</strong></div><span>STATIC</span></div>
+          <div className="beam-diagram">
+            <div className="beam"></div>
+            <div className="support support-left"></div><div className="support support-right"></div>
+            <div className="force"><span>10 kN</span><i></i></div>
+            <div className="span-label"><span>2.0 m</span><span>2.0 m</span></div>
           </div>
-          <div className="floating-note"><span>∑ Fy = 0</span><small>Equilibrium explained</small></div>
+          <div className="results">
+            <div><small>REACTION A</small><strong>5.00 <i>kN</i></strong><span>↑ Vertical</span></div>
+            <div><small>REACTION B</small><strong>5.00 <i>kN</i></strong><span>↑ Vertical</span></div>
+            <div className="result-emphasis"><small>MAX. BENDING MOMENT</small><strong>10.00 <i>kN·m</i></strong><span>At mid-span</span></div>
+          </div>
+          <div className="moment-diagram">
+            <div className="diagram-title"><span>BENDING MOMENT DIAGRAM</span><span>kN·m</span></div>
+            <div className="moment-plot"><div className="zero-line"></div><div className="moment-fill"></div><span>10.00</span></div>
+          </div>
+          <div className="visual-foot"><span><i /> ILLUSTRATIVE CALCULATION</span><span>4.0 m span · 10 kN central load</span></div>
+          <div className="visual-stamp">ENGINEERING<br/>WITH CLARITY</div>
         </div>
       </section>
 
-      <section className="trust-strip">
-        <div className="shell trust-inner">
-          <span>MADE FOR THE WAY ENGINEERS THINK</span>
-          <div><b>01</b> Calculate</div><div><b>02</b> Visualise</div><div><b>03</b> Understand</div>
-        </div>
+      <section className="principles">
+        <div><b>01</b><span>Calculate with purpose</span></div>
+        <div><b>02</b><span>Visualise the behaviour</span></div>
+        <div><b>03</b><span>Understand the result</span></div>
       </section>
 
-      <section className="section shell" id="tools">
-        <div className="section-heading">
-          <div><div className="eyebrow">THE PLATFORM</div><h2>One workspace.<br /><em>More engineering insight.</em></h2></div>
-          <p>Start with structural beam analysis and grow into a connected collection of engineering tools.</p>
+      <section className="section content-section" id="capabilities">
+        <div className="section-intro">
+          <div><div className="eyebrow">WHAT WE ARE BUILDING</div><h2>Digital tools grounded<br/>in <em>engineering principles.</em></h2></div>
+          <p>EngineerAI is developing a growing suite of engineering tools, beginning with structural beam analysis and calculation explanations.</p>
         </div>
-        <div className="tool-grid">
-          {tools.map((tool) => (
-            <article className="tool-card" key={tool.number}>
-              <div className="tool-card-top"><span>{tool.number}</span><span className="tool-arrow">↗</span></div>
-              <div className="tool-symbol">{tool.number === "01" ? "⌁" : tool.number === "02" ? "∿" : tool.number === "03" ? "σ" : "＋"}</div>
-              <h3>{tool.title}</h3>
-              <p>{tool.description}</p>
-              <div className="tool-tag"><i />{tool.tag}</div>
+        <div className="capability-grid">
+          {capabilities.map((item) => (
+            <article className="capability-card" key={item.number}>
+              <div className="card-meta"><span>{item.number}</span><span>↗</span></div>
+              <div className="capability-symbol">{item.symbol}</div>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+              <div className="card-status"><i />{item.status}</div>
             </article>
           ))}
         </div>
+        <p className="section-footnote">Availability labels describe the current development stage. Features marked as planned are not yet offered as production services.</p>
       </section>
 
       <section className="audience-section" id="students">
-        <div className="shell audience-grid">
+        <div className="audience-layout">
           <div className="audience-copy">
-            <div className="eyebrow">FOR THE NEXT GENERATION</div>
-            <h2>Learn the method.<br /><em>Not just the answer.</em></h2>
-            <p>EngineerAI helps engineering students connect equations, diagrams and physical behaviour — so the process makes sense, not just the final number.</p>
-            <ul>{studentFeatures.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
+            <div className="eyebrow">FOR ENGINEERING STUDENTS</div>
+            <h2>Build understanding.<br/><em>Strengthen confidence.</em></h2>
+            <p>Engineering education is about more than reaching a numerical answer. EngineerAI is being designed to help students follow the method, interpret diagrams and understand why each step matters.</p>
+            <ul>{studentBenefits.map((item) => <li key={item}><span>✓</span>{item}</li>)}</ul>
             <a className="text-link" href="#pricing">Explore student access <span>→</span></a>
           </div>
-          <div className="student-panel">
-            <div className="panel-top"><span>STUDENT WORKSPACE</span><span className="live-pill">LEARNING MODE</span></div>
-            <div className="lesson-label">WORKED EXAMPLE / 01</div>
-            <h3>Find the support reactions</h3>
-            <div className="equation-card"><small>STEP 01 · VERTICAL EQUILIBRIUM</small><strong>∑ Fy = 0</strong><p>RA + RB − 10 = 0</p><div className="equation-result">RA + RB = 10 kN</div></div>
-            <div className="equation-card equation-muted"><small>STEP 02 · MOMENT ABOUT A</small><strong>∑ MA = 0</strong><p>RB × 4 − 10 × 2 = 0</p></div>
-            <div className="panel-progress"><span /><span /><span /></div>
-            <div className="panel-caption">A clear path from the free-body diagram to the answer.</div>
+          <div className="learning-card">
+            <div className="learning-top"><span>LEARNING WORKFLOW / 01</span><span>EXAMPLE</span></div>
+            <div className="learning-label">VERTICAL EQUILIBRIUM</div>
+            <h3>Determine the support reactions</h3>
+            <div className="equation"><small>START WITH THE EQUILIBRIUM CONDITION</small><strong>ΣFᵧ = 0</strong><p>Rₐ + Rᵦ − 10 = 0</p></div>
+            <div className="equation secondary"><small>TAKE MOMENTS ABOUT SUPPORT A</small><strong>ΣMₐ = 0</strong><p>Rᵦ × 4 − 10 × 2 = 0</p></div>
+            <div className="learning-result"><span>RESULT</span><strong>Rₐ = 5 kN&nbsp;&nbsp; Rᵦ = 5 kN</strong></div>
+            <p className="learning-caption">Illustrative worked example for learning purposes.</p>
           </div>
         </div>
       </section>
 
-      <section className="section shell business-section" id="business">
+      <section className="section business-section" id="business">
         <div className="business-panel">
           <div className="business-copy">
-            <div className="eyebrow">FOR ENGINEERING TEAMS</div>
-            <h2>Built to support<br /><em>real-world workflows.</em></h2>
-            <p>A professional workspace for engineering businesses that need repeatable calculations, organised projects and clear technical records.</p>
-            <ul>{businessFeatures.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
-            <a className="button button-light" href="#pricing">Explore business plans <span>→</span></a>
+            <div className="eyebrow light">FOR ENGINEERING BUSINESSES</div>
+            <h2>Tools for more<br/><em>consistent workflows.</em></h2>
+            <p>We aim to help engineering teams organise calculations and work through technical problems with clear, repeatable digital processes.</p>
+            <ul>{businessBenefits.map((item) => <li key={item}><span>✓</span>{item}</li>)}</ul>
+            <a className="button button-light" href="#contact">Discuss business access <span>→</span></a>
           </div>
-          <div className="business-stat-card">
-            <div className="stat-top"><span>PROJECT OVERVIEW</span><span>PREVIEW</span></div>
-            <div className="stat-number">04 <small>ACTIVE WORKSPACES</small></div>
-            <div className="stat-divider" />
-            <div className="stat-row"><span><i className="stat-dot dot-blue" /> Beam assessment</span><b>Updated today</b></div>
-            <div className="stat-row"><span><i className="stat-dot dot-green" /> Shaft calculations</span><b>In review</b></div>
-            <div className="stat-row"><span><i className="stat-dot dot-gold" /> Equipment project</span><b>Draft</b></div>
-            <div className="stat-footer">TEAM WORKSPACE <span>↗</span></div>
+          <div className="business-graphic">
+            <div className="graphic-head"><span>ENGINEERING WORKSPACE</span><span>CONCEPT</span></div>
+            <div className="graphic-number">01<small>CONNECTED CALCULATION WORKFLOW</small></div>
+            <div className="graphic-line"></div>
+            <div className="graphic-row"><span><i className="blue-dot"></i> Analysis setup</span><b>INPUT</b></div>
+            <div className="graphic-row"><span><i className="green-dot"></i> Calculation process</span><b>METHOD</b></div>
+            <div className="graphic-row"><span><i className="gold-dot"></i> Results & review</span><b>OUTPUT</b></div>
+            <div className="graphic-caption">A foundation for future professional tools</div>
+          </div>
+        </div>
+      </section>
+
+      <section className="about-section" id="about">
+        <div className="about-inner">
+          <div className="about-index">ENGINEERAI TECHNOLOGIES / COMPANY PROFILE</div>
+          <div className="about-grid">
+            <h2>Practical engineering.<br/><em>Thoughtful technology.</em></h2>
+            <div>
+              <p><strong>EngineerAI Technologies (Pty) Ltd</strong> is a South African engineering technology venture focused on developing accessible digital tools for engineering learning, analysis and professional workflows.</p>
+              <p>Our approach brings engineering principles and software together: making technical processes more visual, structured and easier to follow.</p>
+              <div className="about-values"><span>ENGINEERING-LED</span><span>TECHNOLOGY-ENABLED</span><span>BUILT TO GROW</span></div>
+            </div>
           </div>
         </div>
       </section>
 
       <section className="pricing-section" id="pricing">
-        <div className="shell">
-          <div className="pricing-heading">
-            <div className="eyebrow">SIMPLE ACCESS</div>
-            <h2>Engineering tools should be <em>within reach.</em></h2>
-            <p>Start with a plan that fits the way you work.</p>
-          </div>
-          <div className="pricing-grid">
-            <article className="price-card">
-              <div className="price-label">STUDENT VERIFIED</div>
-              <h3>For students building confidence.</h3>
-              <div className="price"><strong>R40</strong><span>/ month</span></div>
-              <p className="price-note">Proposed launch price · Student verification required</p>
-              <a className="button button-primary price-button" href="#early-access">Student access <span>→</span></a>
-              <div className="price-divider" />
-              <ul>{studentFeatures.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
-              <p className="annual-note">Annual option planned: R400 / year.</p>
-            </article>
-            <article className="price-card price-business">
-              <div className="business-ribbon">FOR PROFESSIONAL TEAMS</div>
-              <div className="price-label">BUSINESS</div>
-              <h3>For teams that need more from their tools.</h3>
-              <div className="price business-price"><strong>Custom</strong></div>
-              <p className="price-note">Plans based on team size and requirements</p>
-              <a className="button button-dark price-button" href="#early-access">Business enquiries <span>→</span></a>
-              <div className="price-divider" />
-              <ul>{businessFeatures.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
-              <p className="annual-note">Monthly and annual business options planned.</p>
-            </article>
-          </div>
-          <p className="pricing-disclaimer">Pricing and features are proposed for launch planning. Paid subscriptions are not yet available on this preview website.</p>
+        <div className="section-intro pricing-intro">
+          <div><div className="eyebrow">ACCESS & PRICING</div><h2>Designed around<br/><em>different users.</em></h2></div>
+          <p>Our initial pricing direction is focused on accessible student use and tailored business access in South Africa.</p>
         </div>
+        <div className="pricing-grid">
+          <article className="price-card">
+            <div className="price-kicker">STUDENT ACCESS</div><h3>For the next generation of engineers.</h3>
+            <div className="price"><strong>R40</strong><span>/ month</span></div>
+            <p>Proposed introductory price. Student verification is intended before access is granted.</p>
+            <div className="price-rule"></div>
+            <ul>{studentBenefits.map((item) => <li key={item}><span>✓</span>{item}</li>)}</ul>
+            <div className="price-foot">Annual option under consideration: R400 / year.</div>
+          </article>
+          <article className="price-card business-price">
+            <div className="price-kicker">BUSINESS ACCESS</div><h3>For teams with professional requirements.</h3>
+            <div className="price"><strong>Custom</strong></div>
+            <p>Business pricing will be based on team size, tools and workflow requirements.</p>
+            <div className="price-rule"></div>
+            <ul>{businessBenefits.map((item) => <li key={item}><span>✓</span>{item}</li>)}</ul>
+            <div className="price-foot">Business plans are being developed.</div>
+          </article>
+        </div>
+        <p className="pricing-note">Indicative pricing only. Online registration, subscriptions and payments are not yet available. No payment should be made through this preview website.</p>
       </section>
 
-      <section className="closing-section shell" id="early-access">
-        <div className="closing-card">
-          <div className="eyebrow">THE NEXT STEP STARTS HERE</div>
-          <h2>Make engineering<br /><em>make sense.</em></h2>
-          <p>EngineerAI is being built for students and businesses who want clearer, more useful engineering tools.</p>
-          <a className="button button-primary" href="https://engineerai-roda.streamlit.app" target="_blank" rel="noreferrer">Try the current prototype <span>↗</span></a>
-          <small>Website accounts and subscriptions are coming in a future release.</small>
+      <section className="contact-section" id="contact">
+        <div className="contact-inner">
+          <div className="eyebrow light">START A CONVERSATION</div>
+          <h2>Let's move engineering<br/><em>forward, together.</em></h2>
+          <p>Interested in the platform, student access or future business solutions? The public enquiry channels are being prepared for launch.</p>
+          <a className="button button-light" href="https://engineerai-roda.streamlit.app" target="_blank" rel="noreferrer">Explore the current prototype <span>↗</span></a>
+          <small>For now, the engineering prototype is available separately. Website accounts and payment services are not active.</small>
         </div>
       </section>
 
       <footer className="site-footer">
-        <div className="shell footer-main">
-          <a className="brand footer-brand" href="#"><span className="brand-mark">E</span><span>Engineer<span className="brand-light">AI</span></span></a>
-          <p>Engineering, explained.</p>
-          <div className="footer-links"><a href="#tools">Platform</a><a href="#students">Students</a><a href="#business">Businesses</a><a href="#pricing">Pricing</a></div>
+        <div className="footer-main">
+          <a className="brand footer-brand" href="#home"><span className="brand-mark">E</span><span className="brand-name">Engineer<span>AI</span><small>TECHNOLOGIES</small></span></a>
+          <p>Engineering insight. Built for better work.</p>
+          <nav className="footer-nav" aria-label="Footer navigation"><a href="#capabilities">Capabilities</a><a href="#students">Students</a><a href="#business">Business</a><a href="#about">About</a><a href="#pricing">Pricing</a></nav>
         </div>
-        <div className="shell footer-bottom"><span>© 2026 EngineerAI. All rights reserved.</span><span>Built for better engineering understanding.</span></div>
+        <div className="footer-bottom"><span>© 2026 EngineerAI Technologies (Pty) Ltd. All rights reserved.</span><span>South Africa</span></div>
       </footer>
     </main>
   );
