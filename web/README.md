@@ -37,3 +37,19 @@ This website is currently an informational preview. It does not yet provide:
 Do not collect payments or promise paid access until those services have been implemented, tested and secured.
 
 The existing Streamlit engineering prototype remains separate and unchanged.
+
+
+## Deploy on Cloudflare Pages (free static hosting)
+
+The website uses Next.js static export (`output: "export"`) and writes the deployable site to `web/out/`.
+
+1. Push or merge the website branch into the GitHub repository's `main` branch.
+2. In the Cloudflare dashboard, open **Workers & Pages** and choose **Create application → Pages → Connect to Git**.
+3. Select the `rodaTAKI2468-sketch/EngineerAI` repository.
+4. Set the production branch to `main`.
+5. Set the root directory to `web`.
+6. Set the build command to `npm run build`.
+7. Set the build output directory to `out`.
+8. Deploy. Cloudflare will provide a `*.pages.dev` address.
+
+No API keys or payment credentials are needed for this static informational website. Do not add payment secrets until the authenticated payment backend is implemented.
